@@ -14,6 +14,8 @@ from anna.errors import AnnaError
 from anna.parsing import record_id
 
 
+import utils.transport
+import utils.session
 class ErrorGroup(click.Group):
     def invoke(self, ctx):
         try:
